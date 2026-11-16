@@ -1,0 +1,28 @@
+{
+    "induk": {
+        "module": "TitikSampah",
+        "model": "TitikSampah",
+        "table": "titiksampah",
+        "module_baru": "TitikSampah",
+        "model_baru": "TitikSampah",
+        "table_baru": "titiksampah",
+        "fields": {
+            "nama_tps": "nama_tps_tps",
+            "kecamatan": "kecamatan",
+            "deskripsi": "deskripsi"
+        }
+    },
+    "anak": {
+        "module": "Laporan",
+        "model": "Laporan",
+        "table": "laporan",
+        "module_baru": "Laporan",
+        "model_baru": "Laporan",
+        "table_baru": "laporan",
+        "fields": {
+            "volume_sampah": "volume_sampah",
+            "status_kondisi": "status_kondisi_kondisi",
+            "foto_bukti": "foto_bukti_bukti"
+        }
+    }
+}
